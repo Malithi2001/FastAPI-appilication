@@ -56,10 +56,10 @@ API Endpoints
 }
 
 Project Structure
-  ├── main.py
-├── model.pkl
-├── feature_names.pkl
-├── target_names.pkl
-├── requirements.txt
-└── README.md
-├── train_model.ipynb
+ main.py
+ model.pkl
+ feature_names.pkl
+ target_names.pkl
+ requirements.txt
+ README.md
+ train_model.ipynb
